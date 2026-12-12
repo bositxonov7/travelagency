@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+.header {
+    background-color: #05070c;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #0066ff;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.logo span {
+    color: #ffcc00;
+}
+
+.nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    margin-left: 24px;
+    font-weight: 600;
+}
+
+.nav a:hover {
+    color: #ffcc00;
+}
+
+.hero {
+    background: linear-gradient(135deg, #05070c 0%, #0044cc 100%);
+    color: #ffffff;
+    padding: 95px 8%;
+    text-align: center;
+}
+
+.hero-box {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #dbeafe;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    background-color: #ffcc00;
+    color: #05070c;
+    padding: 14px 34px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 800;
+    display: inline-block;
+}
+
+.tours-section {
+    padding: 75px 8%;
+}
+
+.tours-section h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 45px;
+    color: #05070c;
+}
+
+.tour-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 28px;
+}
+
+.tour-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    border-bottom: 4px solid #ffcc00;
+}
+
+.tour-badge {
+    display: inline-block;
+    background-color: #0066ff;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.tour-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #05070c;
+}
+
+.tour-card p {
+    color: #475569;
+    font-size: 15px;
+    margin-bottom: 22px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 16px;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: 800;
+    color: #0066ff;
+}
+
+.book-small {
+    background-color: #05070c;
+    color: #ffcc00;
+    padding: 8px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.booking-section {
+    background-color: #05070c;
+    color: #ffffff;
+    padding: 75px 8%;
+}
+
+.booking-container {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.booking-container h2 {
+    color: #ffcc00;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.booking-container p {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.booking-form input,
+.booking-form select {
+    padding: 14px;
+    border-radius: 6px;
+    border: 1px solid #1e3a8a;
+    background-color: #0f172a;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.booking-form button {
+    padding: 15px;
+    background-color: #ffcc00;
+    color: #05070c;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.footer {
+    background-color: #030408;
+    color: #94a3b8;
+    text-align: center;
+    padding: 30px;
+    border-top: 2px solid #0066ff;
+}
+
+.signature {
+    color: #ffcc00;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-top: 8px;
+}
